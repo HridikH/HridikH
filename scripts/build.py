@@ -155,7 +155,7 @@ if __name__ == "__main__":
     write("assets/avatar.svg", avatar_svg(THEMES["dark"]))
     avatar_png(ROOT / "assets" / "avatar.png")
     t = ADAPTIVE
-    write("assets/banner.svg", banner())
+    write("assets/hh-2027.svg", banner())
     write("assets/stack.svg", adapt(stack(t)))
     for p in PROJECTS:
         write(f"assets/card-{p['slug']}.svg", adapt(card(t, p)))

@@ -1,4 +1,4 @@
-<a href="https://hridikhingorani.com"><img src="assets/banner.svg" width="100%" alt="Hridik Hingorani. Computer Engineering @ UIUC. Robotics, embedded systems, controls."></a>
+<a href="https://hridikhingorani.com"><img src="assets/hh-2027.svg" width="100%" alt="Hridik Hingorani. Computer Engineering @ UIUC. Robotics, embedded systems, controls."></a>
 
 I'm Hridik. I study Computer Engineering at UIUC and spend most of my time getting robots to do what the math says they should.\
 Right now that's a humanoid that has to survive being shoved, and a full-size electric car that drives itself around a track.
